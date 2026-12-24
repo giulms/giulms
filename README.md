@@ -2,7 +2,7 @@
 
 **`Quality Engineer`**
 
-Me chamo Giulliano Lucas Muniz, tenho 19 anos e sou natural de Recife. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Cesar School. Sou apaixonado por tecnologia, inovação e pessoas.
+Me chamo Giulliano Lucas Muniz, tenho 20 anos e sou natural de Recife. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Cesar School. Sou apaixonado por tecnologia, inovação e pessoas.
 <p align="left">
     <a href="https://www.instagram.com/giulliano.mnz/" target="_blank">
         <img 
