@@ -2,7 +2,7 @@
 
 **`Quality Engineer`**
 
-Chamo-me Giulliano Lucas Muniz, tenho 20 anos e sou natural de Recife. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas na Cesar School. Sou apaixonado por tecnologia, inovação e pessoas.
+Me chamo Giulliano Muniz, tenho 20 anos e sou natural de Recife. Atualmente, sou graduado em Análise e Desenvolvimento de Sistemas pela César School. Sou apaixonado por tecnologia, inovação e pessoas.
 
 <p align="left">
   <a href="https://www.instagram.com/giulliano.mnz/" target="_blank" rel="noopener noreferrer">
@@ -22,8 +22,8 @@ Chamo-me Giulliano Lucas Muniz, tenho 20 anos e sou natural de Recife. Atualment
   <a href="https://github.com/giulms?tab=repositories&sort=stargazers" target="_blank" rel="noopener noreferrer">
     <img
       alt="Total de estrelas"
-      title="Total de estrelas GitHub"
-      src="https://custom-icon-badges.demolab.com/github/stars/giulms?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
+      title="Total de estrelas no GitHub"
+      src="https://custom-icon-badges.demolab.com/github/stars/giulms?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=Estrelas&logoColor=white"
     />
   </a>
   <a href="https://github.com/giulms?tab=followers" target="_blank" rel="noopener noreferrer">
@@ -56,15 +56,22 @@ Chamo-me Giulliano Lucas Muniz, tenho 20 anos e sou natural de Recife. Atualment
 
 ### 📊 Estatísticas
 
-<p>
-  <img
-    alt="GitHub Stats"
-    height="195"
-    src="https://github-readme-stats.vercel.app/api?username=giulms&show_icons=true&theme=tokyonight&locale=pt-br"
-  />
-  <img
-    alt="Top Languages"
-    height="195"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=giulms&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
-  />
+<p align="left">
+  <a href="https://github.com/giulms">
+    <img
+      alt="Linguagens mais usadas"
+      width="540"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=giulms&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9"
+    />
+  </a>
+</p>
+
+<p align="left">
+  <a href="https://github.com/giulms">
+    <img
+      alt="Sequência de contribuições no GitHub"
+      width="540"
+      src="https://github-readme-streak-stats.herokuapp.com/?user=giulms&theme=tokyonight&locale=pt_BR"
+    />
+  </a>
 </p>
